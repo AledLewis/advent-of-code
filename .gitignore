@@ -1,0 +1,21 @@
+# --- Advent of Code content, deliberately not redistributed ---
+# Puzzle inputs are personal to an account and AoC asks that they are not
+# shared. Each day reads its input from a local Input.kt built from the
+# committed Input.kt.template alongside it.
+Input.kt
+# Saved copies of puzzle text.
+prob.md
+
+# --- Gradle ---
+.gradle/
+build/
+
+# --- IDE ---
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# --- Generated output ---
+# Day 9 renders its working state as SVG; these are build artefacts.
+*.svg

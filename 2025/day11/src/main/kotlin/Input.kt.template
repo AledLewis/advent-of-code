@@ -1,0 +1,13 @@
+// Template for day11/src/main/kotlin/Input.kt, which is gitignored.
+//
+// Advent of Code asks that puzzle inputs are not redistributed, so each day's
+// input is kept out of this repository. To run this day, copy this file to
+// Input.kt in the same directory and paste in your own input from
+// https://adventofcode.com/2025/day/11.
+//
+// Expected shape, one entry per line:
+// one device per line as "name: neighbour neighbour ..."
+
+val puzz = """
+PASTE YOUR PUZZLE INPUT HERE
+"""
