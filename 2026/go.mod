@@ -1,3 +1,3 @@
-module example.com/advent-of-code
+module example.com/aoc
 
 go 1.27.3
